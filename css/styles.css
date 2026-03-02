@@ -1,0 +1,165 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(rgba(244, 244, 244, 0.85), rgba(244, 244, 244, 0.85)), url('../recursos/img/fondo.jpg');
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    padding-top: 80px;
+}
+/* Menu */
+header {
+    background: #000000;
+    color: #F5710A;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;           /*Cambios realizados*/
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-sizing: border-box;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    color: #F5710A;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+    color: #e6e6e6;
+}
+
+.toggle {
+    display: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* Diseño Responsivo */
+@media(max-width: 768px) {
+    .menu {
+        display: none;
+        flex-direction: column;
+        background: #333;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 200px;
+        padding: 10px;
+    }
+
+    .menu.active {
+        display: flex;
+    }
+
+    .toggle {
+        display: block;
+    }
+}
+
+/* VIDEO */
+.video-container {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+video {
+    width: 80%;
+    max-width: 600px;
+    border-radius: 10px;
+}
+
+/* TABLA */
+.table-section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+table {
+    width: 50%;
+    margin: auto;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+}
+
+th {
+    background: #000000;
+    color: #F5710A;
+    text-align: center;
+}
+
+td {
+    text-align: left;
+}
+
+tr:nth-child(even){     /* Reparte el estilo a los demas hijos por pares (Colores intercalados en la tabla) */
+    background: #f2f2f2;
+}
+
+/* CARRUSEL */
+#galeria {
+    padding: 40px 20px;
+}
+
+.titulo-galeria {
+    text-align: center;
+}
+
+.carousel {
+    position: relative;
+    max-width: 600px;
+    margin: 20px auto;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.carousel img {
+    width: 100%;
+    display: none;
+}
+
+.carousel img.active {
+    display: block;
+}
+
+.buttons {
+    text-align: center;
+    margin-top: 10px;
+}
+
+button {
+    padding: 8px 15px;
+    margin: 5px;
+    cursor: pointer;
+    border: none;
+    background: #F5710A;
+    color: white;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #222;
+}
+
+.parrafo-section {
+    text-align: center;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    line-height: 1.5;
+    width: 50%;
+    margin: auto;
+}

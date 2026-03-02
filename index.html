@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>Práctica 2 Programación Web</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="css/styles.css">
+    </head>
+    <body>
+        <!-- ****** MENÚ ****** -->
+         <header>
+            <h2>Práctica 2 | Galería</h2>
+            <div class="toggle" onclick="toggleMenu()">☰</div>
+            <nav class="menu" id="menu">
+                <a href="#">Inicio</a>
+                <a href="#video">Video</a>
+                <a href="#tabla">Tabla</a>
+                <a href="#galeria">Galería</a>
+            </nav>
+         </header>
+         <!-- ****** PÁRRAFO ****** -->
+         <section id="parrafo" class="parrafo-section">
+            <p>Esta página web fue realizada con el fin de visualizar a grandes razgos como es y 
+               a que se dedica ser un prograador web, sus diferencias e información adicional con respecto
+               a esta disciplina.
+            </p>
+         </section>
+         <!-- ****** VIDEO ****** -->
+         <section id="video" class="video-container">
+            <h2>Video Integrado</h2>
+            <video controls>
+                <source src="recursos/videos/Video PW.mp4" type="video/mp4">
+                Tu navegador no soporta video
+            </video>
+         </section>
+         <!-- ****** TABLA ****** -->
+         <section id="tabla" class="table-section">
+            <h2>Tabla de funciones del programador web</h2>
+            <table>
+                <tr>  <!--Crea filas -->
+                    <th>Función</th> <!-- Crea columnas-->
+                    <th>Descripción</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Optimizar el código del sitio web</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Mejorar los tiempos de carga</td>
+                </tr>
+                <tr>
+                    <td>3</td> <!-- Crea celdas -->
+                    <td>Mejorar la seguridad del sitio web</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Crear las bases para que el sitio web no se caiga a la hora de 
+                        tener muchos usuarios navegando</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Hace que su sitio web funcione de manera inteligente en 
+                        todos los dispositivos</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>Hace que el sitio web se comunique correctamente con otras plataformas</td>
+                </tr>
+            </table>
+         </section>
+         <!-- ****** CARRUSEL ****** -->
+         <section id="galeria">
+            <h2 class="titulo-galeria">Galería Carrusel</h2>
+            <div class="carousel">
+                <img src="recursos/img/img1.jpg" class="active">
+                <img src="recursos/img/img2.jpg">
+                <img src="recursos/img/img3.jpg">
+                <img src="recursos/img/img4.jpg">
+                <img src="recursos/img/img5.jpg">
+            </div>
+            <div class="buttons">
+                <button onclick="prev()">Anterior</button>
+                <button onclick="next()">Siguiente</button>
+            </div>
+         </section>
+         <script src="js/script.js"></script>
+    </body>
+</html>
